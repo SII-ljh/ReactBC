@@ -1,0 +1,21 @@
+cff-version: 1.2.0
+message: "If you use ReactBC, please cite this software and the original React-OT work."
+title: "ReactBC: Bond-Change Encoding for Transition-State Structure Prediction"
+type: software
+authors:
+  - name: "ReactBC contributors"
+version: 0.1.0
+date-released: 2026-08-03
+repository-code: "https://github.com/SII-ljh/ReactBC"
+license: CC-BY-NC-SA-4.0
+keywords:
+  - transition-state prediction
+  - computational chemistry
+  - geometric deep learning
+  - bond-change encoding
+references:
+  - type: software
+    title: "React-OT"
+    authors:
+      - name: "React-OT contributors"
+    repository-code: "https://github.com/deepprinciple/react-ot"

@@ -1,0 +1,47 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.eggs/
+build/
+dist/
+.pytest_cache/
+.coverage
+htmlcov/
+
+# Model weights & datasets (NOT tracked — download separately)
+*.ckpt
+*.pt
+*.pth
+*.pkl
+*.lmdb
+*.npz
+# Small derived arrays used by the committed analysis scripts are allowed.
+!analysis/*.npz
+data/
+checkpoint/
+checkpoints/
+wandb/
+
+# Logs & outputs
+logs/
+logs_repro/
+*.log
+/eval_output/
+/samples/
+/ref_ts/
+/tmp/
+
+# Editor / OS
+.DS_Store
+.idea/
+.vscode/
+*.bak
+*.bak_*
+
+# Notebook checkpoints
+.ipynb_checkpoints/
+
+# Local assistant state
+.claude/
+.omc/

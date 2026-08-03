@@ -1,0 +1,16 @@
+{
+  "label": "perlayer_edgeonly",
+  "ckpt": "checkpoint/RPSB-FT-Schedule/leftnet-bc-edgeonly-perlayer-s42-84416025297a/sb-epoch=199-step=14209.ckpt",
+  "nfe": 100,
+  "bz": 72,
+  "seed": 42,
+  "n": 1073,
+  "n_finite": 1073,
+  "mean": 0.16063691904139643,
+  "median": 0.1313665110528904,
+  "std": 0.11598840295310633,
+  "lt_0.05": 0.12488350419384903,
+  "lt_0.10": 0.3448275862068966,
+  "lt_0.20": 0.7297297297297297,
+  "lt_0.30": 0.8825722273998136
+}

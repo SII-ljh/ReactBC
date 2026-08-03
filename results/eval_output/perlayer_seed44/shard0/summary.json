@@ -1,0 +1,13 @@
+{
+  "shard_idx": 0,
+  "num_shards": 1,
+  "ckpt": "checkpoint/RPSB-FT-Schedule/leftnet-bc-full-perlayer-s44-06d10a71865c/sb-epoch=199-step=14209.ckpt",
+  "nfe": 100,
+  "bz": 72,
+  "seed": 42,
+  "n_samples": 1073,
+  "mean": 0.16025600409659524,
+  "median": 0.13067292697462632,
+  "std": 0.11605771269336405,
+  "wall_seconds": 616.9683682918549
+}
